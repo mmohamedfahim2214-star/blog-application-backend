@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": "u1796451498244",
+      "name": "Mohamed Fahim",
+      "email": "mmohamedfahim2214@gmail.com",
+      "password": "2caabd4169d02896776681dd8cf4f051:32dde987eb58ecddcc0145afcddb4a46b2af79d6f5acebfaf87db0b620f01ed7431e449669a7acfe5982257888451e50f4e70e3f388ea2ba1988da8c80378a73"
+    }
+  ],
+  "posts": [
+    {
+      "id": "p1",
+      "title": "Why your first project should be small",
+      "category": "Learning",
+      "author": "Anaya R.",
+      "authorId": "seed",
+      "date": "2026-11-02",
+      "body": "Pick something you can finish in a weekend. A finished small project teaches more than an abandoned big one, and it gives you something real to show."
+    },
+    {
+      "id": "p2",
+      "title": "CSS Grid in ten minutes",
+      "category": "CSS",
+      "author": "Karthik S.",
+      "authorId": "seed",
+      "date": "2026-11-09",
+      "body": "Grid lets you describe a layout in two lines: how many columns you want and how much space sits between them. Start with repeat(auto-fill, minmax())."
+    },
+    {
+      "id": "p3",
+      "title": "Form validation that does not annoy people",
+      "category": "JavaScript",
+      "author": "Meera P.",
+      "authorId": "seed",
+      "date": "2026-11-18",
+      "body": "Check fields when the person leaves them or submits, say exactly what is wrong, and never clear what they typed."
+    }
+  ]
+}
